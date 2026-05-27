@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Vinod Kumar Ganta — Full-Stack Developer & UI Designer crafting high-performance, accessible web experiences with modern technologies.">
+  <meta name="keywords" content="portfolio, full-stack developer, UI designer, web developer, accessible websites">
+  <meta name="author" content="Vinod Kumar Ganta">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#6c63ff">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vinod Kumar Ganta — Portfolio">
+  <meta property="og:description"
+    content="Full-Stack Developer & UI Designer crafting beautiful, accessible web experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vinodkumarganta.dev">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vinod Kumar Ganta — Portfolio">
+  <meta name="twitter:description"
+    content="Full-Stack Developer & UI Designer crafting beautiful, accessible web experiences.">
+
+  <title>Vinod Kumar Ganta — Full-Stack Developer &amp; UI Designer</title>
+
+  <link rel="canonical" href="https://vinodkumarganta.dev">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Skip Navigation Link -->
+  <a href="#main-content" class="skip-link" id="skip-nav">Skip to main content</a>
+
+  <!-- Background Glow Effect -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ======================== HEADER / NAV ======================== -->
+  <header class="site-header" role="banner">
+    <nav class="nav-container" role="navigation" aria-label="Primary navigation">
+      <a href="index.html" class="nav-logo" aria-label="Vinod Kumar Ganta — Home">
+        <span class="logo-accent">&lt;</span>VKG<span class="logo-accent">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu"
+        id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link" role="menuitem" aria-current="page">Home</a></li>
+        <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="portfolio.html" class="nav-link" role="menuitem">Portfolio</a></li>
+        <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======================== MAIN CONTENT ======================== -->
+  <main id="main-content" role="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge" aria-hidden="true">
+            <span class="dot"></span>
+            Available for work
+          </span>
+
+          <h1 id="hero-heading">
+            Hi, I'm <span class="text-gradient">Vinod Kumar Ganta</span><br>
+            Full-Stack Developer
+          </h1>
+
+          <p class="hero-description">
+            I craft pixel-perfect, accessible, and performant web experiences that bridge beautiful design with robust
+            engineering. Passionate about semantic HTML5, modern CSS, and inclusive interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a href="portfolio.html" class="btn btn-primary" id="hero-cta-portfolio">
+              <span class="btn-icon" aria-hidden="true">🚀</span>
+              View My Work
+            </a>
+            <a href="contact.html" class="btn btn-secondary" id="hero-cta-contact">
+              <span class="btn-icon" aria-hidden="true">💬</span>
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative orbits -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS OVERVIEW -->
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">What I Do</span>
+          <h2 class="section-title" id="skills-heading">Core Competencies</h2>
+          <p class="section-subtitle">Building modern web applications with a focus on accessibility, performance, and
+            delightful user experiences.</p>
+        </header>
+
+        <div class="skills-grid" role="list">
+          <!-- Skill 1 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">🏗️</div>
+            <h3>Semantic HTML5</h3>
+            <p>Structuring content with meaningful, accessible markup using header, nav, main, section, article, and
+              footer elements.</p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">ARIA</span>
+              <span class="skill-tag">SEO</span>
+            </div>
+          </article>
+
+          <!-- Skill 2 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">🎨</div>
+            <h3>Modern CSS & Design</h3>
+            <p>Crafting responsive layouts with CSS Grid, Flexbox, custom properties, and smooth animations for premium
+              experiences.</p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">Grid</span>
+              <span class="skill-tag">Flexbox</span>
+            </div>
+          </article>
+
+          <!-- Skill 3 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">♿</div>
+            <h3>Web Accessibility</h3>
+            <p>Implementing WCAG 2.1 AA guidelines with ARIA labels, keyboard navigation, and screen reader
+              compatibility.</p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">WCAG</span>
+              <span class="skill-tag">a11y</span>
+              <span class="skill-tag">Screen Readers</span>
+            </div>
+          </article>
+
+          <!-- Skill 4 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">⚡</div>
+            <h3>Performance & SEO</h3>
+            <p>Optimizing for Lighthouse 100 scores with efficient code, lazy loading, meta tags, and structured data.
+            </p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">Lighthouse</span>
+              <span class="skill-tag">Core Web Vitals</span>
+              <span class="skill-tag">Schema</span>
+            </div>
+          </article>
+
+          <!-- Skill 5 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">🔧</div>
+            <h3>JavaScript & Frameworks</h3>
+            <p>Building interactive, dynamic applications with vanilla JS and modern frameworks following best
+              practices.</p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">ES6+</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+            </div>
+          </article>
+
+          <!-- Skill 6 -->
+          <article class="skill-card reveal" role="listitem">
+            <div class="skill-icon" aria-hidden="true">📱</div>
+            <h3>Responsive Design</h3>
+            <p>Creating fluid, mobile-first layouts that adapt beautifully across all screen sizes and devices.</p>
+            <div class="skill-tags" aria-label="Related technologies">
+              <span class="skill-tag">Mobile-First</span>
+              <span class="skill-tag">Media Queries</span>
+              <span class="skill-tag">PWA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS TEASER -->
+    <section class="section" aria-labelledby="featured-heading" style="background: var(--clr-bg-secondary);">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Featured Work</span>
+          <h2 class="section-title" id="featured-heading">Recent Projects</h2>
+          <p class="section-subtitle">A curated selection of projects showcasing semantic architecture, accessibility,
+            and polished design.</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project 1: Birthday Gift -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrapper">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='375' viewBox='0 0 600 375'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236c63ff'/%3E%3Cstop offset='100%25' stop-color='%2300d4aa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='%231a1a2e' width='600' height='375'/%3E%3Ccircle cx='300' cy='188' r='80' fill='url(%23g1)' opacity='0.3'/%3E%3Ctext x='300' y='195' font-family='sans-serif' font-size='24' fill='white' text-anchor='middle'%3EBirthday Gift%3C/text%3E%3C/svg%3E"
+                alt="Screenshot of an interactive Birthday Gift website with festive animations"
+                class="project-thumbnail" width="600" height="375" loading="lazy">
+              <div class="project-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm"
+                  aria-label="View Birthday Gift project details">View Project</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Web Development</span>
+              <h3>Birthday Gift</h3>
+              <p>An interactive and animated celebration website built with semantic HTML and modern CSS triggers.</p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Animations</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Spacelink -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrapper">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='375' viewBox='0 0 600 375'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='100%25' stop-color='%23ffd700'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='%231a1a2e' width='600' height='375'/%3E%3Ccircle cx='300' cy='188' r='80' fill='url(%23g2)' opacity='0.3'/%3E%3Ctext x='300' y='195' font-family='sans-serif' font-size='24' fill='white' text-anchor='middle'%3ESpacelink%3C/text%3E%3C/svg%3E"
+                alt="Visualization of the Spacelink Quantum Data Relay project" class="project-thumbnail" width="600"
+                height="375" loading="lazy">
+              <div class="project-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm" aria-label="View Spacelink project details">View
+                  Project</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Quantum Tech</span>
+              <h3>Spacelink: Quantum Relay</h3>
+              <p>A high-efficiency photon-based deep space data relay simulation exploring quantum superdense coding.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Quantum Physics</span>
+                <span>Data Simulation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Photography -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrapper">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='375' viewBox='0 0 600 375'%3E%3Cdefs%3E%3ClinearGradient id='g3' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300d4aa'/%3E%3Cstop offset='100%25' stop-color='%236c63ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='%231a1a2e' width='600' height='375'/%3E%3Ccircle cx='300' cy='188' r='80' fill='url(%23g3)' opacity='0.3'/%3E%3Ctext x='300' y='195' font-family='sans-serif' font-size='24' fill='white' text-anchor='middle'%3EPhotography Portfolio%3C/text%3E%3C/svg%3E"
+                alt="Photography portfolio showcase with responsive gallery layout" class="project-thumbnail"
+                width="600" height="375" loading="lazy">
+              <div class="project-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm"
+                  aria-label="View Photography Showcase details">View Project</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Photography</span>
+              <h3>Photography Showcase</h3>
+              <p>A professional visual portfolio designed for photographers to showcase their work with impact.</p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS Grid</span>
+                <span>Responsive Design</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: BoldX -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrapper">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='375' viewBox='0 0 600 375'%3E%3Cdefs%3E%3ClinearGradient id='g4' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%239b59b6'/%3E%3Cstop offset='100%25' stop-color='%236c63ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='%231a1a2e' width='600' height='375'/%3E%3Ccircle cx='300' cy='188' r='80' fill='url(%23g4)' opacity='0.3'/%3E%3Ctext x='300' y='195' font-family='sans-serif' font-size='24' fill='white' text-anchor='middle'%3EBoldX E-Commerce%3C/text%3E%3C/svg%3E"
+                alt="BoldX E-Commerce shopping platform preview" class="project-thumbnail" width="600" height="375"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm" aria-label="View BoldX project details">View
+                  Project</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">E-Commerce</span>
+              <h3>BoldX: Online Shopping</h3>
+              <p>A bold and modern e-commerce platform featuring intuitive navigation and high-conversion design.</p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Smart Mini Air Cooler -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrapper">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='375' viewBox='0 0 600 375'%3E%3Cdefs%3E%3ClinearGradient id='g5' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300d4aa'/%3E%3Cstop offset='100%25' stop-color='%23ffd700'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='%231a1a2e' width='600' height='375'/%3E%3Ccircle cx='300' cy='188' r='80' fill='url(%23g5)' opacity='0.3'/%3E%3Ctext x='300' y='195' font-family='sans-serif' font-size='24' fill='white' text-anchor='middle'%3ESmart Air Cooler%3C/text%3E%3C/svg%3E"
+                alt="Smart Mini Air Cooler IoT project preview" class="project-thumbnail" width="600" height="375"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm"
+                  aria-label="View Smart Mini Air Cooler details">View Project</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">IoT</span>
+              <h3>Smart Mini Air Cooler</h3>
+              <p>An intelligent cooling system using IoT sensors to monitor and adjust airflow in real-time.</p>
+              <div class="project-tech">
+                <span>Arduino</span>
+                <span>IoT</span>
+                <span>Sensors</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+          <a href="portfolio.html" class="btn btn-secondary" id="view-all-projects">View All Projects →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Let's Collaborate</span>
+          <h2 class="section-title" id="cta-heading">Ready to Build Something <span
+              class="text-gradient">Amazing</span>?</h2>
+          <p class="section-subtitle" style="margin-bottom: var(--space-2xl);">I'm always excited to work on projects
+            that push the boundaries of accessibility and design.</p>
+          <a href="contact.html" class="btn btn-primary" id="cta-contact">
+            <span class="btn-icon" aria-hidden="true">✉️</span>
+            Start a Conversation
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" aria-label="Vinod Kumar Ganta — Home">
+            <span class="logo-accent">&lt;</span>VKG<span class="logo-accent">/&gt;</span>
+          </a>
+          <p>Building accessible, performant, and beautiful web experiences — one semantic tag at a time.</p>
+        </div>
+
+        <nav aria-label="Footer navigation — Pages">
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer navigation — Resources">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.w3.org/WAI/WCAG21/quickref/" target="_blank" rel="noopener noreferrer">WCAG
+                Guidelines</a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"
+                rel="noopener noreferrer">MDN HTML Docs</a></li>
+            <li><a href="https://web.dev/accessibility/" target="_blank" rel="noopener noreferrer">Web.dev a11y</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub Profile">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn Profile">LinkedIn</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                aria-label="Twitter Profile">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Vinod Kumar Ganta. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub">
+            <span aria-hidden="true">GH</span>
+          </a>
+          <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <span aria-hidden="true">LI</span>
+          </a>
+          <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer"
+            aria-label="Twitter">
+            <span aria-hidden="true">TW</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+
+</html>
